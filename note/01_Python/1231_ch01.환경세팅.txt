@@ -1,0 +1,6 @@
+1장. 환경 세팅 및 주피터 노트북 사용 
+- anaconda install -> table of contents 확장 설치
+
+- 주피터 노트북 : 실행방법 Shift | ctrl | alt + enter 
+
+- esc + m, a, b 
